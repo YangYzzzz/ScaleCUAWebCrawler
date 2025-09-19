@@ -1,0 +1,10 @@
+selenium
+loguru
+pandas
+pillow
+tqdm
+opencv-python
+deprecated
+filelock
+langdetect
+bs4

@@ -1,0 +1,9 @@
+[
+    {"url": "http://10.140.52.49:6666/", "name": "wa_shopping"},
+    {"url": "http://10.140.52.49:6667/", "name": "wa_shopping_admin_user"},
+    {"url": "http://10.140.52.49:6667/admin", "name": "wa_shopping_admin_admin"},
+    {"url": "http://10.140.52.49:6668/forums/all", "name": "wa_forum"},
+    {"url": "http://10.140.52.49:6669/explore", "name": "wa_gitlab"},
+    {"url": "http://10.140.52.49:6670/wikipedia_en_all_maxi_2022-05/A/User:The_other_Kiwix_guy/Landing", "name": "wa_wiki"},
+    {"url": "http://10.140.52.49:6671/", "name": "wa_map"}
+]
